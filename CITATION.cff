@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this manuscript or verification code, please cite it as below."
+title: "Zero Saddles and Differentiability of Component Densities for the Random Plane Wave (PC-1534)"
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: University of Hong Kong
+date-released: 2026-12-26
+repository-code: "https://github.com/bochencs/pc1534-random-plane-wave-component-density-differentiability"
+license: CC-BY-4.0

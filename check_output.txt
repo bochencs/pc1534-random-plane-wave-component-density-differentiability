@@ -1,0 +1,4 @@
+$ python3 check_1534.py
+Graph color identity and switch jumps: 16128 exact configurations
+Normalized two-point limiting jet: nonsingular 6-by-6 circle Gram matrix
+Frame, inverse and trace bounds: 128 exact rational cases
